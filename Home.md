@@ -42,5 +42,5 @@
 - click 'down-arrow' near 'IIS Express' button and then chose your web browser
 - click Ctrl+F5 to start project
 
-## step 5: Enjoy testing
+## step 5: Enjoy testing and developing
 
