@@ -4,7 +4,7 @@
 
 - MS Visual Studio (2017 or later)
   https://visualstudio.microsoft.com/ru/downloads
-- .NET Core SDK (v 2.1)
+- .NET Core SDK (v 2.1.607)
   https://dotnet.microsoft.com/download/dotnet-core/2.1
 - NodeJS (v 12.13.1 LTS or later) 
   https://nodejs.org
