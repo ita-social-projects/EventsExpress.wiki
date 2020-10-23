@@ -20,18 +20,9 @@
 	'EventExpress' project -> 
 	right-click -> 
 	Properties -> 
-	Build -> 
-	go to 'Output' section
-- uncheck checkbox 'XML documentation file' and then check it again
-- go to 'solution explorer' -> 
-	'EventExpress' project -> 
-	right-click -> 
-	Properties -> 
 	Debug ->
 	go to 'Web server settings' section
-- make sure that 'Enable SSL' is checked
-- make sгre that  URL near is 'https://localhost:44376/'*
-* otherwise go to appsettings.json and change value for 'Port' in 'HostSettings' section 
+- make sure that 'Enable SSL' is checked 
 - press Ctrl+Shift+S for save all
 - press Ctrl+Shift+B or Build -> Build Solution
 - wait until process completed
