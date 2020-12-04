@@ -25,6 +25,7 @@
 
 ## step 4: Start project
 - click Ctrl+F5 to start project without debugging or F5 otherwise
+  you can use Debug command -> Start Debugging/ Start Without Debugging
 
 ## step 5: Enjoy testing and developing
 
