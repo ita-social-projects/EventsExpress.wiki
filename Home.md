@@ -19,6 +19,7 @@
 - choose EventsExpress as startup project
 ![EventsExpress  as startup project](https://i.ibb.co/TtFNTmh/Screenshot-23.png)
 - choose IIS Express profile for Windows and EventsExpress otherwise
+![Choose profile](https://i.ibb.co/r0vFHbv/Screenshot-24.png)
 - press Ctrl+Shift+B or Build -> Build Solution
 - wait until process completed
 
