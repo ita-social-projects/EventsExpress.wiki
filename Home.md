@@ -4,8 +4,8 @@
 
 - MS Visual Studio (2017 or later)
   https://visualstudio.microsoft.com/ru/downloads
-- .NET Core SDK (v 2.1.607)
-  https://dotnet.microsoft.com/download/dotnet-core/2.1
+- .NET Core SDK (v 3.1.403)
+  https://dotnet.microsoft.com/download/dotnet-core/3.1
 - NodeJS (v 12.13.1 LTS or later) 
   https://nodejs.org
 
@@ -16,22 +16,13 @@
 
 ## step 2: Prepare project
 
-- go to 'solution explorer' -> 
-	'EventExpress' project -> 
-	right-click -> 
-	Properties -> 
-	Debug ->
-	go to 'Web server settings' section
-- make sure that 'Enable SSL' is checked 
-- press Ctrl+Shift+S for save all
+- choose EventsExpress as startup project
+- choose IIS Express profile for Windows and EventsExpress otherwise
 - press Ctrl+Shift+B or Build -> Build Solution
 - wait until process completed
 
-
 ## step 4: Start project
-- make sure that EventsExpress chosen as startup project
-- click 'down-arrow' near 'IIS Express' button and then chose your web browser
-- click Ctrl+F5 to start project
+- click Ctrl+F5 to start project without debugging or F5 otherwise
 
 ## step 5: Enjoy testing and developing
 
