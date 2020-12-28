@@ -5,5 +5,6 @@
 ## New features to add:
 * Possibility to create an event w\ chain of locations
 * Possibility to create a series of events
+* New page 'About us' that implemented on the main page before user authorized
 
 ## Everything else:
