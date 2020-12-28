@@ -1,11 +1,12 @@
 ## Redesign:
 * Configure local deployment to IIS
-* Configure user secrets to store connectionstrings and other secure data
-* Cleanup CSS (remove all useless elements from `ClientApp\src\components\layout\colorlib.css`)
+* Configure user secrets to store connection strings and other secure data
 
 ## New features to add:
-* Thomesing to do
+* Possibility to create an event w\ chain of locations
 
-## Puplishing
+## Publishing
 * Find hosting to store database
 * Configure CI/CD
+
+## Everything else:
