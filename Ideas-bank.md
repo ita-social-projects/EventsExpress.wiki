@@ -3,7 +3,7 @@
 * Migrate photo storage to Azure blobs
 
 ## New features to add:
-* Possibility to create an event w\ multiple locations (as a hiking routeб for example)
+* Possibility to create an event w\ multiple locations (as a hiking route, for example)
 * Possibility to create a series of events
 * New page 'About us' that implemented on the main page before user authorized
 
