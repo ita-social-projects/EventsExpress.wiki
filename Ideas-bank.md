@@ -6,6 +6,6 @@
 * Possibility to create an event w\ multiple locations (as a hiking route, for example)
 * Possibility to create a series of events
 * New page 'About us' that implemented on the main page before user authorized
-* Define politics and implement them due to user's activities
+* Define politics and implement them due to user's activities and priotities
 
 ## Everything else:
