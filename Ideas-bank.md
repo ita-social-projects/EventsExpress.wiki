@@ -1,4 +1,4 @@
-## Redesign:
+ as## Redesign:
 * Configure user secrets to store connection strings and other secure data (probably migrate to Azure Key-Vault)
 * Migrate photo storage to Azure blobs
 
@@ -6,6 +6,7 @@
 * Possibility to create an event w\ multiple locations (as a hiking route, for example)
 * Possibility to create a series of events
 * New page 'About us' that implemented on the main page before user authorized
-* Define politics and implement them due to user's activities and priotities
+* Define politics and implement them due to user's activities and priorities
+* Implement the possibility of the integral rate of users (consider as a participant so the owner of event)
 
 ## Everything else:
