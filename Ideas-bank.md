@@ -9,5 +9,6 @@
 * It would be good to force logout user when it is blocked by admin
 
 ## Everything else:
+* Change comments pagination to 'infinity loading' style
 * New page 'About us' that implemented on the main page before user authorized
 * Define politics and implement them due to user's activities and priorities
