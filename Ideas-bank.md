@@ -5,8 +5,9 @@
 ## New features to add:
 * Possibility to create an event w\ multiple locations (as a hiking route, for example)
 * Possibility to create a series of events
-* New page 'About us' that implemented on the main page before user authorized
-* Define politics and implement them due to user's activities and priorities
-* Implement the possibility of the integral rate of users (consider as a participant so the owner of event)
+* Implement the possibility of the integral rate of users (consider as a participant so the owner of the event)
+* It would be good to force logout user when it is blocked by admin
 
 ## Everything else:
+* New page 'About us' that implemented on the main page before user authorized
+* Define politics and implement them due to user's activities and priorities
