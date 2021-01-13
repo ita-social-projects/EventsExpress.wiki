@@ -1,9 +1,9 @@
 # **Mission** 
-***
-## Of the product
+### Of the product
 Is to help people easily find companions of the same interest for spending time together.
-## Of the project
+### Of the project
 Is to create a platform(?) for the students’ self-improvement by developing both hard and soft skills.
+
 
 
 # **Our goals**
