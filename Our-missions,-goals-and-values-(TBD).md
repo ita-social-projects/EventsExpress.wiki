@@ -1,4 +1,4 @@
-# Mission 
+# **Mission** 
 ***
 ## Of the product
 Is to help people easily find companions of the same interest for spending time together.
@@ -6,7 +6,7 @@ Is to help people easily find companions of the same interest for spending time 
 Is to create a platform(?) for the students’ self-improvement by developing both hard and soft skills.
 
 
-**Our goals**
+# **Our goals**
 
 To build a product(product) to meet the needs of people who are looking for a possibility to create/join the event.
 To prepare trainees for the open positions in Softserve by providing opportunities for gaining practical experience with SDLC, real meetings, etc.
