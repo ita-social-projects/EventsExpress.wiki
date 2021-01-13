@@ -14,7 +14,7 @@ To prepare trainees for the open positions in Softserve by providing opportuniti
 
 **Our values:**
 
-**Commitment**
+# **Commitment**
 The students are dedicated to involvement in real project development. 
 
 **Honesty**
