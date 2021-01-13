@@ -1,4 +1,6 @@
 # **Mission** 
+***
+
 ### Of the product
 Is to help people easily find companions of the same interest for spending time together.
 ### Of the project
