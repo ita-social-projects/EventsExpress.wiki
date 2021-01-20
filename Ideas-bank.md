@@ -1,5 +1,5 @@
- as## Redesign:
-* Configure user secrets to store connection strings and other secure data (probably migrate to Azure Key-Vault)
+ ## Redesign:
+* Configure user secrets to store connection strings and other secure data (probably migrate to Azure [Key-Vault](https://azure.microsoft.com/en-us/services/key-vault/) or [App-Configuration](https://azure.microsoft.com/en-us/services/app-configuration/))
 * Migrate photo storage to Azure blobs
 
 ## New features to add:
