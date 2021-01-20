@@ -7,6 +7,8 @@
 * Possibility to create a series of events
 * Implement the possibility of the integral rate of users (consider as a participant so the owner of the event)
 * It would be good to force logout user when it is blocked by admin
+* Implement the event's creation wizard
+* Implement the event's creation draft
 
 ## Everything else:
 * Change comments pagination to 'infinity loading' style
