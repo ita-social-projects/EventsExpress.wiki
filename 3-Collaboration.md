@@ -2,3 +2,4 @@
 * The roles on the project are described in chapter 3.2.
 * The team squad is changeable (see chapter 3.3.)
 * We've got different regular meetings (see chapter 3.4.)
+
