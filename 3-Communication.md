@@ -4,7 +4,7 @@ EventsExpress **Dev Daily stand-up** meeting (Mo-Fr at 14:00 - 18:00)
 
 EventsExpress **QC Daily stand-up** meeting (Mo-Fr at 14:00 - 18:00)
 
-EventsExpress BA - PO/PM **Backlog refinement** meeting (Tu, Fr at 13:00 - 13:15)
+EventsExpress **BA-PO/PM Backlog refinement** meeting (Tu, Fr at 13:00 - 13:15)
 
 EventsExpress **Weekly Demo** (Mo at 16:00 - 17:00)
 
