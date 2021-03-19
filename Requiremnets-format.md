@@ -5,7 +5,9 @@ On this project all requirements are represented in **User Stories** (Stakeholde
 **User Story template:**
 
 **As a <role> **
+
 **I want <goal> **
+
 **so that <benefit>.**
  
 ***Assumptions & Constraints***
@@ -19,6 +21,7 @@ On this project all requirements are represented in **User Stories** (Stakeholde
   
 ***TBD***
   **1. List all existing blockers, PO review state, estimation needs.**
+
 
 
 
@@ -60,11 +63,11 @@ can vary widely depending on the circumstances.
 
 • **Business requirements**: statements of goals, objectives, and outcomes
 that describe why a change has been initiated. They can apply to the whole
-of an enterprise, a business area, or a specific initiative. (“We need to contact the customer with xyz information”)
+of an enterprise, a business area, or a specific initiative. ("Reduce the incorrectly processed orders by 50% by the end of next quarter.")
 
 • **Stakeholder requirements**: describe the needs of stakeholders that must
 be met in order to achieve the business requirements. They may serve as a
-bridge between business and solution requirements.
+bridge between business and solution requirements.("Add new customer account", "Check order status.")
 
 • **Solution requirements**: describe the capabilities and qualities of a
 solution that meets the stakeholder requirements. They provide the
@@ -73,16 +76,16 @@ implementation of the solution. Solution requirements can be divided into
 two sub-categories:
 • **functional requirements**: describe the capabilities that a solution
 must have in terms of the behavior and information that the solution
-will manage, and
+will manage. ("Allow sorting by account opening date.")
 • **non-functional requirements** or quality of service requirements:
 do not relate directly to the behavior of functionality of the solution,
 but rather describe conditions under which a solution must remain
-effective or qualities that a solution must have.
+effective or qualities that a solution must have. ("Require strong passwords of at least 8 characters in length containing a minimum of one non-alphabet sign.")
 
 • **Transition requirements**: describe the capabilities that the solution must
 have and the conditions the solution must meet to facilitate the transition from
 the current state to the future state, but which are not needed once the
 change is complete. They are differentiated from other requirements types
 because they are of a temporary nature. Transition requirements address
-topics such as data conversion, training, and business continuity.
+topics such as data conversion, training, and business continuity. ("Must run on all Java platforms including 64-bit versions.")
 
