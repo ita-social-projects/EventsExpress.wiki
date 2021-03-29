@@ -35,5 +35,3 @@ The students follow and implement the effective methods and approaches in techno
 ### **Investigative Approach**
 The students adopt an investigative/critical approach before making a judgment, while accessing information, conducting research, or when social issues are in question, and come to a conclusion by analyzing cases in an objective manner.
 
-### **Informed Self-Confidence***
-With an awareness of the boundaries of their knowledge, ability and authority, the students act boldly and resolutely in fulfilling their responsibilities and solving the issues they encounter, and when necessary, they self-criticize.
