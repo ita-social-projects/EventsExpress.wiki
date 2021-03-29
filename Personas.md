@@ -1,3 +1,6 @@
+**Personas** are used as part of User Centered Design methodologies.  They are detailed profiles of fictional characters which represent a specific segment of users within a targeted demographic.  For this reason, analyst and designers typically use personas together with market segmentation.  They are intended to help application designers fully envision and understand the different attitudes and behaviors of users within various demographic segments.
+
+
 Christian
 41 y.o.
 Vienna, Austria
