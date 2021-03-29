@@ -8,7 +8,7 @@ Is to create a platform for the students’ self-improvement by developing both 
 
 # **Our goals**
 
-To build a product(product) to meet the needs of people who are looking for a possibility to create/join the event.
+To build a product to meet the needs of people who are looking for a possibility to create/join the event.
 To prepare trainees for the open positions in Softserve by providing opportunities for gaining practical experience with SDLC, real meetings, etc.
 
 
