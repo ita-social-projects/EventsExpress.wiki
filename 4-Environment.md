@@ -1,5 +1,3 @@
-# Welcome to the EventsExpress wiki!
-*****************************
 ## step 0: Software requirements
 
 - MS Visual Studio (2017 or later)
