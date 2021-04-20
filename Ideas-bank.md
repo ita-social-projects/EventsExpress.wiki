@@ -9,6 +9,8 @@
 * It would be good to force logout user when it is blocked by admin
 * Implement the event's creation wizard
 * Implement the event's creation draft
+* Implement user-filled field for pagination
+* Implement the possibility of attaching media to the event feedback
 
 ## Everything else:
 * Change comments pagination to 'infinity loading' style
