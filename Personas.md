@@ -49,12 +49,16 @@ keen on reading, fond of the world literature, would be happy to discuss and sha
 Texas, USA
 
 Client Partner, working dad, has a big house.
+
 **Behaviours**
+
 - creates notes for every meeting and stores them in OneNote;
 - hits gym at 4am 4 times a week;
 - drives a car;
 - goes to business trips to Ukraine once in 3/4 month.
+
 **Needs and Goals**
+
 - when on business trip wants to experience local culture;
 - if there is no gym in his apartments he wants to find some physical activity;
 - wants to keep strict work hours so is looking to what to do if there is no dinner planned with colleagues.
