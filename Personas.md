@@ -3,8 +3,8 @@
 ***
 
 
-**Christian**
-41 y.o.
+**Christian**,
+41 y.o.,
 Vienna, Austria
 
 a passionate traveler, willing to find a good company of like-minded people in order to organize trips both inside the country and abroad
@@ -12,18 +12,17 @@ a passionate traveler, willing to find a good company of like-minded people in o
 ***
 
 
-**Kate**
-19 y.o.
-Kyiv, Ukraine
+**Kate**,
+19 y.o., Kyiv, Ukraine
 
-“a life of the party”, loves disco, master classes in dance, different social get-togethers, cocktail parties, etc. 
+“A life of the party”, loves disco, master classes in dance, different social get-togethers, cocktail parties, etc. 
 
 ***
 
 
 
-**Dan**
-14 y.o.
+**Dan**,
+14 y.o.,
 Chernivtsi, Ukraine
 
 a schoolboy
@@ -33,8 +32,8 @@ wants to make new friends and have fun together
 
 
 
-**Sofia**
-99 y.o.
+**Sofia**,
+99 y.o.,
 Lviv, Ukraine
 
 a pensioner
@@ -44,8 +43,8 @@ keen on reading, fond of the world literature, would be happy to discuss and sha
 
 
 
-**David**
-43 y.o.
+**David**,
+43 y.o.,
 Texas, USA
 
 Client Partner, working dad, has a big house.
@@ -67,8 +66,8 @@ Client Partner, working dad, has a big house.
 
 
 
-**Anton**
-24 y.o.
+**Anton**,
+24 y.o.,
 Kyiv, Ukraine
 
 Developer, lives alone, spends two last winters in Bali.
@@ -90,8 +89,8 @@ Developer, lives alone, spends two last winters in Bali.
 
 
 
-**Renata**
-36 y.o.
+**Renata**,
+36 y.o.,
 Dnipro, Ukraine
 
 Business Analyst, has one kid and a dog.
@@ -113,8 +112,8 @@ Business Analyst, has one kid and a dog.
 
 
 
-**Kathrin**
-19 y.o.
+**Kathrin**,
+19 y.o.,
 Lviv, Ukraine
 
 Student, looks for a job, lives in dormitory.
