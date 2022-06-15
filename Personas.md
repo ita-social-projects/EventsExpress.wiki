@@ -62,6 +62,12 @@ Client Partner, working dad, has a big house.
 - if there is no gym in his apartments he wants to find some physical activity;
 - wants to keep strict work hours so is looking to what to do if there is no dinner planned with colleagues.
 
+**Assumptions:**
+
+1) We assume, that when David organizes an event, he will want to create a schedule, so that all participants could understand a plan of event;
+2) We assume, that when David organizes an event, he will want to share info about it, so that potential particiapants see it and join the event;
+3) We assume, that when David organizes an event, he will want to understand the level of participants so that he could choose activities according to their level.
+
 ***
 
 
@@ -84,6 +90,12 @@ Developer, lives alone, spends two last winters in Bali.
 - does mountains climbing once a year with friends;
 - needs someone to clean his apartment;
 - plans to buy dog soon.
+
+**Assumptions:**
+
+1) We assume, that when Anton has an experience and knowledge, he will want to share it with his teammates, so that he can have fun, make a team building and get new experience;
+2) We assume, that when David works at event, he will want his contacts can be visible to clients, so that he gets more orders;
+3) We assume, that when David works at event, he will want clients can be able to see his works from other events, so that he gets more orders.
 
 ***
 
@@ -108,6 +120,12 @@ Business Analyst, has one kid and a dog.
 - wants to build successful product;
 - struggles to be a good mom and building career.
 
+**Assumptions:**
+
+1) We assume, that when Renata has experience and interesting knowledge she will want to find an event, so that she could upgrade her skills and share her experience;
+2) We assume, that if Renata needs to get new experience she will want to have one place with interesting events so that all interesting events for her would be in one place;
+3) We assume, that if Renata doesn't have experience she will want to find new connections for her, so that she could have in her connections more people connected to her interests and could spend time with them.
+
 ***
 
 
@@ -131,3 +149,9 @@ Student, looks for a job, lives in dormitory.
 - wants to land a job at SoftServe;
 - tries to build relations in developers community;
 - wants to have decent salary and move to her own apartment.
+
+**Assumptions:**
+
+1) We assume, that if Kathrin doesn't have experience she will want to find a source where to learn something new, so that she could get new experience;
+2) We assume, that when Kathrin organizes an event she will want to find speaker, so that interested people join her event;
+3) We assume, that if Kathrin is a speaker on an event she will want to understand who the audience, so that she could present the right information.
