@@ -11,6 +11,13 @@
 * Implement the event's creation draft
 * Implement user-filled field for pagination
 * Implement the possibility of attaching media to the event feedback
+* Ability to report the event
+* Ability to put event on hold
+* Ability to leave feedback to the event when it is finished
+* Ability to create a cooperative event with 2+ owners and moderators
+* Integrated event stream window for online/mixed events
+* Ability to ban the event participants by the creator of the event
+* Add a verification badge to the popular event creators or official individuals/companies
 
 ## Everything else:
 * Change comments pagination to 'infinity loading' style
