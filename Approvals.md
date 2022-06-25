@@ -1,1 +1,11 @@
-Approval page is created to write down and track the approvals about technical, visual or abstract items that were discussed during the sessions.
+_Approval page is created to write down and track the approvals about technical, visual or abstract items that were discussed during the sessions._
+
+
+1) The design (mockup) of the owner's and participant's page with the lists of the events and tiny statistics.
+
+**Date Time**:
+21-06-2022 15:10
+
+**Status**: Approved by PO
+
+**Additional context**: https://www.figma.com/file/YWu7He6mI1xoK3HbNoFrQX/Untitled?node-id=1652%3A2947
