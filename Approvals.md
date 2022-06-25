@@ -6,6 +6,6 @@ _Approval page is created to write down and track the approvals about technical,
 **Date Time**:
 21-06-2022 15:10
 
-**Status**: Approved by PO
+**Status**: Approved by PO (Needs to be approved by TL)
 
 **Additional context**: https://www.figma.com/file/YWu7He6mI1xoK3HbNoFrQX/Untitled?node-id=1652%3A2947
