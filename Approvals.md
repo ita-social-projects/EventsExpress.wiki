@@ -1,0 +1,1 @@
+Approval page is created to write down and track the approvals about technical, visual or abstract items that were discussed during the sessions.
