@@ -1,4 +1,4 @@
-_Approval page is created to write down and track the approvals about technical, visual or abstract items that were discussed during the sessions._
+_Approval page is created to write down and track the approval statuses about technical, visual or abstract items that were discussed during the sessions._
 
 
 1) The design (mockup) of the owner's and participant's page with the lists of the events and tiny statistics.
