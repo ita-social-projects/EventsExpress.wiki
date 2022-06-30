@@ -26,3 +26,18 @@ _Approval page is created to write down and track the approval statuses about te
 - To create wireframes based on this diagram
 
 **Additional context**: https://www.figma.com/file/YWu7He6mI1xoK3HbNoFrQX/Untitled?node-id=0%3A1
+
+3) The design (mockup) of the owner's and participant's page with the lists of the events and tiny statistics.
+
+**Date Time**:
+30-06-2022 15:00
+
+**Status**: Partly approved by TL. Needs to be reviewed and implement the ideas that were discussed.
+
+**Ideas**:
+- To add "Deleted events" section.
+- To add "Like"/"Saved" section.
+- Create the diagram of state for Participant and Owner mode.
+- Think about whether likes and (archivation/save) are the same or not.
+
+**Additional context**: https://www.figma.com/file/YWu7He6mI1xoK3HbNoFrQX/Untitled?node-id=1724%3A2907
