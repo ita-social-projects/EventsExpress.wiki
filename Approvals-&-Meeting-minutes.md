@@ -41,3 +41,18 @@ _Approval page is created to write down and track the approval statuses about te
 - Think about whether likes and (archivation/save) are the same or not.
 
 **Additional context**: https://www.figma.com/file/YWu7He6mI1xoK3HbNoFrQX/Untitled?node-id=1724%3A2907
+
+4) The demonstration and discussion of the UAT Requirements-Based Test Cases.
+
+**Date Time**:
+01-07-2022 15:00
+
+**Status**: Partly approved by TL and PO. Needs to be reviewed and change the mistakes.
+
+**Ideas**:
+- To add 2-3 test cases;
+- To divide test cases into suits;
+- To add pre-conditionals;
+- To cut off the repeating steps.
+
+**Additional context**: https://docs.google.com/document/d/160RIyLSvkw-JB7wlUCCzOD2VFRG3cOX4jrZyLI9p0m4/edit?usp=sharing
