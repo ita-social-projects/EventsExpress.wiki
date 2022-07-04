@@ -23,7 +23,7 @@ _Approval page is created to write down and track the approval statuses about te
 
 **Ideas**:
 - To work on detailed specification of Event card Join process when there is a specific condition stated
-- To create wireframes based on this diagram
+- To create wireframe based on this diagram
 
 **Additional context**: https://www.figma.com/file/YWu7He6mI1xoK3HbNoFrQX/Untitled?node-id=0%3A1
 
@@ -56,3 +56,15 @@ _Approval page is created to write down and track the approval statuses about te
 - To cut off the repeating steps.
 
 **Additional context**: https://docs.google.com/document/d/160RIyLSvkw-JB7wlUCCzOD2VFRG3cOX4jrZyLI9p0m4/edit?usp=sharing
+
+5) Event card BPMN diagrams - Review
+
+**Date Time**:
+04-07-2022 15:00
+
+**Status**: Approved by TL, should be presented to PO
+
+**Ideas**:
+- to describe each process of Share event option in details
+
+**Additional context**: Link to be provided.
