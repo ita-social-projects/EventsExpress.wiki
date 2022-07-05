@@ -69,7 +69,7 @@ _Approval page is created to write down and track the approval statuses about te
 
 **Additional context**: Link to be provided.
 
-6) Diagrams of state
+6) Diagrams of state and event catalog page
 
 **Date Time**:
 05-07-2022 15:00
