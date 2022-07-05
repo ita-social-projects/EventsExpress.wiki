@@ -74,7 +74,7 @@ _Approval page is created to write down and track the approval statuses about te
 **Date Time**:
 05-07-2022 15:00
 
-**Status**: Reviewed by TL, should be redesigned. The event catalog page approved by PO and TL.
+**Status**: Diagrams were reviewed by TL, should be redesigned. The event catalog page approved by PO and TL.
 
 **Ideas**:
 - Add "Deleted events" list to the catalog page
