@@ -68,3 +68,17 @@ _Approval page is created to write down and track the approval statuses about te
 - to describe each process of Share event option in details
 
 **Additional context**: Link to be provided.
+
+6) Diagrams of state
+
+**Date Time**:
+05-07-2022 15:00
+
+**Status**: Reviewed by TL, should be redesigned. The event catalog page approved by PO and TL.
+
+**Ideas**:
+- Add "Deleted events" list to the catalog page
+- Think about other states
+- Finish state diagrams for next review
+
+**Additional context**: Links to be provided.
