@@ -82,3 +82,17 @@ _Approval page is created to write down and track the approval statuses about te
 - Finish state diagrams for next review
 
 **Additional context**: Links to be provided.
+
+7) Diagram of state and use case diagram
+
+**Date Time**:
+07-07-2022 15:00
+
+**Status**: Diagrams were reviewed by TL, should be redesigned taking to account the recommendations.
+
+**Ideas**:
+- Review state diagram
+- Add recommendations to the use case diagram
+- Start writing user stories about "My events" page
+
+**Additional context**: Links to be provided.
