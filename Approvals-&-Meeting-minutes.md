@@ -96,3 +96,19 @@ _Approval page is created to write down and track the approval statuses about te
 - Start writing user stories about "My events" page
 
 **Additional context**: Links to be provided.
+
+8) Join from the Event card User story review
+
+**Date Time**:
+12-07-2022 15:00
+
+**Status**: In Progress
+
+**Ideas**:
+- Create seperate Epic for Event Card description
+- To add the condition that only registered and logged on user can join the event
+- Provide context in the description
+
+**Additional context**: https://github.com/ita-social-projects/EventsExpress/issues/1406
+
+
