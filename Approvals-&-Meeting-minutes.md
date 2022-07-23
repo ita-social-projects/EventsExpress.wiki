@@ -111,4 +111,27 @@ _Approval page is created to write down and track the approval statuses about te
 
 **Additional context**: https://github.com/ita-social-projects/EventsExpress/issues/1406
 
+8) Event card Epic, Join from event card, See more details of the event User stories review
+
+**Date Time**:
+19-07-2022 15:00
+
+**Status**: Approved by TL and PO
+
+**Additional context**:
+https://github.com/ita-social-projects/EventsExpress/issues/1407
+https://github.com/ita-social-projects/EventsExpress/issues/1406
+https://github.com/ita-social-projects/EventsExpress/issues/1411
+
+9) Invite friends to the event User story review
+
+**Date Time**:
+21-07-2022 15:00
+
+**Status**: In Progress
+
+**Ideas**:
+- Acceptence criteria recommendations were provided
+- To split general scenario for a few separate scenarios
+
 
