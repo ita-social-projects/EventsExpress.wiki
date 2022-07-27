@@ -134,4 +134,11 @@ https://github.com/ita-social-projects/EventsExpress/issues/1411
 - Acceptence criteria recommendations were provided
 - To split general scenario for a few separate scenarios
 
+10) Invite friends to the event, Save event, Share event - User stories review
+
+**Date Time**:
+26-07-2022 15:00
+
+**Status**: Approved (all user stories from Epic 17 are approved)
+
 
