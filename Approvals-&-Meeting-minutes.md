@@ -141,4 +141,11 @@ https://github.com/ita-social-projects/EventsExpress/issues/1411
 
 **Status**: Approved (all user stories from Epic 17 are approved)
 
+11) UAT to the Event Card
 
+**Date Time**:
+03-08-2022 15:10
+
+**Status**: Approved by PO and TL
+
+**Additional context**: 
