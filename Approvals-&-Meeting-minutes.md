@@ -141,6 +141,8 @@ https://github.com/ita-social-projects/EventsExpress/issues/1411
 
 **Status**: Approved (all user stories from Epic 17 are approved)
 
+**Additional context**: https://github.com/ita-social-projects/EventsExpress/issues/1407
+
 11) UAT to the Event Card
 
 **Date Time**:
