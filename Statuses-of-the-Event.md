@@ -1,0 +1,1 @@
+**Statuses of the Event when user is Participant:**
