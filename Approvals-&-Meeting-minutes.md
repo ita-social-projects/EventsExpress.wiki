@@ -151,3 +151,15 @@ https://github.com/ita-social-projects/EventsExpress/issues/1411
 **Status**: Approved by PO and TL
 
 **Additional context**: 
+
+12) 'My events' page for Participant/Creator User story review
+
+**Date Time**:
+12-08-2022 15:10
+
+**Status**: Approved by TL
+
+**Ideas**:
+- To create page on WIKI where definitions of the Event Statuses will be added.
+
+**Additional context**: https://github.com/ita-social-projects/EventsExpress/issues/1403
