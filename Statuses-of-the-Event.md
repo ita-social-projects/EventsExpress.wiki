@@ -4,7 +4,7 @@
 3. Finished event ( time of the event is < than current )
 4. Bookmarked event ( event is bookmarked by user )
 
-**Each event status has several states depending on the conditions which can be true or false:**
+**Each event status has several states depending on the conditions which are true:**
 
 Future event can be in the following states:
 - Future joint event
