@@ -5,6 +5,7 @@
 4. Bookmarked event ( event is bookmarked by user = true )
 
 **Each event status has several states depending on the conditions which can be true or false:**
+
 Future event can be in the following states:
 - Future joint event 
 Conditions: 1. time of the event is > than current = true; 2. user joined the event = true.
