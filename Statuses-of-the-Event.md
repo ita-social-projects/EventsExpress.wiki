@@ -40,7 +40,7 @@ Conditions: 1. time of the event is < than current = true; 2. user is not joined
 1. Future event ( time of the event is > than current )
 2. In-progress event ( time of the event occurs now )
 3. Finished event ( time of the event is < than current )
-4. Drafts ( event is created but not published yet )
+4. Draft ( event is created but not published yet )
 
 
 
