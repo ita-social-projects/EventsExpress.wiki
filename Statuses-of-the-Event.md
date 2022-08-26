@@ -19,16 +19,21 @@ Conditions: 1. time of the event is > than current = true; 2. user is not joined
 
 In-progress event can be in the following states:
 - In-progress joint event 
+
 Conditions: 1. time of the event occurs now = true; 2. user joined the event = true.
 - In-progress unjoint event 
+
 Conditions: 1. time of the event occurs now = true; 2. user is not joined to the event = true.
 - In-progress saved unjoint event 
+
 Conditions: 1. time of the event occurs now = true; 2. user is not joined to the event = true; 3. event is bookmarked by user = true.
 
 Finished event can be in the following states:
 - Finished joint event 
+
 Conditions: 1. time of the event is < than current = true; 2. user is joined to the event = true.
 - Finished unjoint event
+
 Conditions: 1. time of the event is < than current = true; 2. user is not joined to the event = true.
 
 
