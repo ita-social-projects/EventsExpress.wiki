@@ -1,8 +1,8 @@
 **There are 4 events statuses for Participant role.**
 1. Future event ( time of the event is > than current )
-2. In-progress event ( time of the event occurs now = true )
-3. Finished event ( time of the event is < than current = true )
-4. Bookmarked event ( event is bookmarked by user = true )
+2. In-progress event ( time of the event occurs now )
+3. Finished event ( time of the event is < than current )
+4. Bookmarked event ( event is bookmarked by user )
 
 **Each event status has several states depending on the conditions which can be true or false:**
 
