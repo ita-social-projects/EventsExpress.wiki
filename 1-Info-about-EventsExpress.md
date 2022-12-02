@@ -4,3 +4,6 @@ Want to explore a new activity or a new travel destination with a friend instead
 Take a chance on something you think would be a good fit, and see what happens!
 
 https://www.youtube.com/watch?v=3kWQBNvJ5HY&feature=youtu.be
+
+Link to deployed project
+https://eventsexpress-test.azurewebsites.net/admin/users?page=1
